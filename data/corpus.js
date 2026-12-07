@@ -1,4 +1,3 @@
-// Corpus entries. Fields are described in README.md.
 const CORPUS = [
   {
     "id": "2macc7",

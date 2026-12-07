@@ -1,4 +1,3 @@
-// Display categories for tags. Unlisted tags appear under "Other".
 const TAG_CATEGORIES = {
   "Role": [
     "daughter",
