@@ -41,7 +41,7 @@ const CORPUS = [
     "genre": "Martyr narrative",
     "storyGroup": "maccabean-mother",
     "authorityChallenged": "Antiochus IV / Seleucid persecution",
-    "witnesses": "Six brothers, the king and court",
+    "witnesses": "Unspecified",
     "sourceLink": "https://www.ellopos.net/elpenor/greek-texts/septuagint/chapter.asp?book=22"
   },
   {
@@ -96,7 +96,7 @@ const CORPUS = [
     "genre": "Philosophical treatise",
     "storyGroup": "maccabean-mother",
     "authorityChallenged": "Antiochus IV / Seleucid persecution",
-    "witnesses": "Sons, the king and court",
+    "witnesses": "Guards",
     "sourceLink": "https://sacred-texts.com/bib/sep/ma4014.htm"
   },
   {
